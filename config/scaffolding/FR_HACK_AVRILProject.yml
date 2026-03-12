@@ -1,0 +1,9 @@
+version: "1.0"
+info:
+  model: int-scaffold
+packages:
+- name: FR_HACK_AVRILProject
+  gitServerName: FR_CPO_GIT
+  gitUrl: https://github.com/cpoder
+  gitUsername: cpoder
+  gitBranch: main
